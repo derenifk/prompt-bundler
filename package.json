@@ -1,0 +1,16 @@
+{
+  "name": "prompt-bundler",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Resolve @include(name) tags in prompt templates into one flat file.",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/main.ts",
+    "test": "node --experimental-strip-types --test tests/bundle.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "author": "Thijs Bakker",
+  "license": "MIT"
+}
