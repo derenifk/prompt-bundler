@@ -69,10 +69,23 @@ and nesting deeper than `--max-depth`.
 | `--json` | off | report with text and byte size |
 | `--check` | off | resolve only, exit 1 on failure |
 
+## Exit codes
+
+| code | meaning |
+| --- | --- |
+| `0` | bundle written, checked, or listed |
+| `1` | resolution failed: missing partial, cycle, depth, unreadable entry |
+| `2` | bad usage: unknown flag, missing entry, bad depth |
+
 ## Project layout
 
 `src/bundle.ts` resolves includes, `src/cli.ts` parses flags and prints,
 `src/main.ts` is the process entry, `tests/` holds the node:test suites.
+
+## Limits
+
+No front matter parsing, no variable substitution, no file watching. Partials
+are plain Markdown; the `.md` suffix is added when a name has none.
 
 ## Development
 
